@@ -19,7 +19,10 @@ public final class ModBlockEntities {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TurbineStructuralBlockEntity>> TURBINE_STRUCTURAL =
             BLOCK_ENTITIES.register("turbine_structural", () ->
-                    BlockEntityType.Builder.of(TurbineStructuralBlockEntity::new, ModBlocks.TURBINE_STRUCTURAL.get()).build(null));
+                    BlockEntityType.Builder.of(
+                            (pos, state) -> new TurbineStructuralBlockEntity(ModBlockEntities.TURBINE_STRUCTURAL.get(), pos, state),
+                            ModBlocks.TURBINE_STRUCTURAL.get()
+                    ).build(null));
 
     private static final Map<EngineType, Map<EngineSize, DeferredHolder<BlockEntityType<?>, BlockEntityType<? extends AbstractTurbineBlockEntity>>>> ENGINE_BES =
             new EnumMap<>(EngineType.class);
