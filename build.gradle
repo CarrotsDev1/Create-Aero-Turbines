@@ -36,7 +36,14 @@ neoForge {
 repositories {
     mavenLocal()
     maven { url = "https://maven.createmod.net" }
-    maven { url = "https://maven.ithundxr.dev/mirror" }
+    maven {
+        url = "https://maven.ithundxr.dev/snapshots"
+        content { includeGroup "com.tterrag.registrate" }
+    }
+    maven {
+        url = "https://maven.realrobotix.me/master"
+        content { includeGroup "com.tterrag.registrate" }
+    }
     exclusiveContent {
         forRepository {
             maven {
@@ -54,7 +61,7 @@ dependencies {
     implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") {
         transitive = false
     }
-    implementation "net.createmod.ponder:Ponder-NeoForge-${minecraft_version}:${ponder_version}"
+    implementation "net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}"
     compileOnly "dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}"
     runtimeOnly "dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}"
     implementation "com.tterrag.registrate:Registrate:${registrate_version}"
