@@ -32,16 +32,31 @@ public class TurbineEngineRenderer extends KineticBlockEntityRenderer<AbstractTu
 
         VertexConsumer solidVb = buffer.getBuffer(RenderType.solid());
 
-        SuperByteBuffer shaft = CachedBuffers.partialFacing(AllPartialModels.SHAFT_HALF, state,
-                be.getEngineType().hasVerticalOutput() ? Direction.UP : facing.getOpposite());
+        Direction shaftFace = be.getEngineType().hasVerticalOutput()
+                ? Direction.UP
+                : (be.getEngineType() == EngineType.TURBOPROP ? facing : facing.getOpposite());
+        SuperByteBuffer shaft = CachedBuffers.partialFacing(AllPartialModels.SHAFT_HALF, state, shaftFace);
         standardKineticRotationTransform(shaft, be, light).renderInto(ms, solidVb);
 
         ms.pushPose();
         if (be.getEngineSize() == EngineSize.LARGE_2X2) {
             Direction right = facing.getClockWise();
-            ms.translate(right.getStepX() * 0.5, 0.5, right.getStepZ() * 0.5);
-            ms.scale(2.0f, 2.0f, 2.0f);
-            ms.translate(-0.25, -0.25, -0.25);
+            Direction back = facing.getOpposite();
+            if (be.getEngineType() == EngineType.TURBOSHAFT) {
+                double cx = 0.5 + (right.getStepX() + back.getStepX()) * 0.5;
+                double cy = 1.5;
+                double cz = 0.5 + (right.getStepZ() + back.getStepZ()) * 0.5;
+                ms.translate(cx, cy, cz);
+                ms.scale(1.65f, 1.0f, 1.65f);
+                ms.translate(-0.5, -0.5, -0.5);
+            } else {
+                double cx = 0.5 + right.getStepX() * 0.5 + back.getStepX() * 0.18;
+                double cy = 1.0;
+                double cz = 0.5 + right.getStepZ() * 0.5 + back.getStepZ() * 0.18;
+                ms.translate(cx, cy, cz);
+                ms.scale(1.85f, 1.85f, 1.85f);
+                ms.translate(-0.5, -0.5, -0.5);
+            }
         }
 
         SuperByteBuffer fan = CachedBuffers.partialFacing(
