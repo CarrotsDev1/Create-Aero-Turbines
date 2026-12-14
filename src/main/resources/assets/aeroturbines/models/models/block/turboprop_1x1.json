@@ -1,0 +1,707 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "casing": "aeroturbines:block/andesite_casing_riveted",
+    "brass": "aeroturbines:block/brass_trim",
+    "copper": "aeroturbines:block/copper_pipe",
+    "iron": "aeroturbines:block/industrial_iron_ribbed",
+    "intake": "aeroturbines:block/intake_bezel",
+    "exhaust": "aeroturbines:block/exhaust_nozzle",
+    "glow": "aeroturbines:block/exhaust_glow",
+    "vent": "aeroturbines:block/vent_grille",
+    "gauge": "aeroturbines:block/gauge_panel",
+    "particle": "aeroturbines:block/andesite_casing_riveted"
+  },
+  "elements": [
+    {
+      "name": "gearbox_collar",
+      "from": [
+        4.8,
+        4.8,
+        0.0
+      ],
+      "to": [
+        11.2,
+        11.2,
+        2.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            6.4,
+            6.4
+          ]
+        },
+        "south": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            6.4,
+            6.4
+          ]
+        },
+        "east": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            2.2,
+            6.4
+          ]
+        },
+        "west": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            2.2,
+            6.4
+          ]
+        },
+        "up": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            6.4,
+            2.2
+          ]
+        },
+        "down": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            6.4,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "name": "gearbox_nose",
+      "from": [
+        3.6,
+        3.6,
+        2.2
+      ],
+      "to": [
+        12.4,
+        12.4,
+        5.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            8.8,
+            8.8
+          ]
+        },
+        "south": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            8.8,
+            8.8
+          ]
+        },
+        "east": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            3.0,
+            8.8
+          ]
+        },
+        "west": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            3.0,
+            8.8
+          ]
+        },
+        "up": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            8.8,
+            3.0
+          ]
+        },
+        "down": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            8.8,
+            3.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "cowl_ring_f",
+      "from": [
+        2.0,
+        2.2,
+        5.2
+      ],
+      "to": [
+        14.0,
+        14.0,
+        6.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            11.8
+          ]
+        },
+        "south": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            11.8
+          ]
+        },
+        "east": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            1.6,
+            11.8
+          ]
+        },
+        "west": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            1.6,
+            11.8
+          ]
+        },
+        "up": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            1.6
+          ]
+        },
+        "down": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            12.0,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "name": "cowl_main",
+      "from": [
+        1.8,
+        2.2,
+        6.8
+      ],
+      "to": [
+        14.2,
+        14.2,
+        13.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing",
+          "uv": [
+            0.0,
+            0.0,
+            12.4,
+            12.0
+          ]
+        },
+        "south": {
+          "texture": "#casing",
+          "uv": [
+            0.0,
+            0.0,
+            12.4,
+            12.0
+          ]
+        },
+        "east": {
+          "texture": "#vent",
+          "uv": [
+            0.0,
+            0.0,
+            7.0,
+            12.0
+          ]
+        },
+        "west": {
+          "texture": "#vent",
+          "uv": [
+            0.0,
+            0.0,
+            7.0,
+            12.0
+          ]
+        },
+        "up": {
+          "texture": "#casing",
+          "uv": [
+            0.0,
+            0.0,
+            12.4,
+            7.0
+          ]
+        },
+        "down": {
+          "texture": "#casing",
+          "uv": [
+            0.0,
+            0.0,
+            12.4,
+            7.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "firewall_ring",
+      "from": [
+        1.2,
+        1.4,
+        13.8
+      ],
+      "to": [
+        14.8,
+        14.8,
+        16.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            13.6,
+            13.4
+          ]
+        },
+        "south": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            13.6,
+            13.4
+          ]
+        },
+        "east": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            2.2,
+            13.4
+          ]
+        },
+        "west": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            2.2,
+            13.4
+          ]
+        },
+        "up": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            13.6,
+            2.2
+          ]
+        },
+        "down": {
+          "texture": "#brass",
+          "uv": [
+            0.0,
+            0.0,
+            13.6,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "name": "chin_scoop",
+      "from": [
+        4.6,
+        0.0,
+        2.4
+      ],
+      "to": [
+        11.4,
+        2.2,
+        13.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#vent",
+          "uv": [
+            0.0,
+            0.0,
+            6.8,
+            2.2
+          ]
+        },
+        "south": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            6.8,
+            2.2
+          ]
+        },
+        "east": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            11.4,
+            2.2
+          ]
+        },
+        "west": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            11.4,
+            2.2
+          ]
+        },
+        "up": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            6.8,
+            11.4
+          ]
+        },
+        "down": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            6.8,
+            11.4
+          ]
+        }
+      }
+    },
+    {
+      "name": "exh_l",
+      "from": [
+        0.0,
+        9.6,
+        7.5
+      ],
+      "to": [
+        1.8,
+        12.2,
+        13.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            2.6
+          ]
+        },
+        "south": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            6.3,
+            2.6
+          ]
+        },
+        "west": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            6.3,
+            2.6
+          ]
+        },
+        "up": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            6.3
+          ]
+        },
+        "down": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            6.3
+          ]
+        }
+      }
+    },
+    {
+      "name": "exh_r",
+      "from": [
+        14.2,
+        9.6,
+        7.5
+      ],
+      "to": [
+        16.0,
+        12.2,
+        13.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            2.6
+          ]
+        },
+        "south": {
+          "texture": "#glow",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            6.3,
+            2.6
+          ]
+        },
+        "west": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            6.3,
+            2.6
+          ]
+        },
+        "up": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            6.3
+          ]
+        },
+        "down": {
+          "texture": "#exhaust",
+          "uv": [
+            0.0,
+            0.0,
+            1.8,
+            6.3
+          ]
+        }
+      }
+    },
+    {
+      "name": "fuel_top",
+      "from": [
+        6.8,
+        14.2,
+        6.8
+      ],
+      "to": [
+        9.2,
+        15.8,
+        13.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            2.4,
+            1.6
+          ]
+        },
+        "south": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            2.4,
+            1.6
+          ]
+        },
+        "east": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            7.0,
+            1.6
+          ]
+        },
+        "west": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            7.0,
+            1.6
+          ]
+        },
+        "up": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            2.4,
+            7.0
+          ]
+        },
+        "down": {
+          "texture": "#copper",
+          "uv": [
+            0.0,
+            0.0,
+            2.4,
+            7.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "gauge_side",
+      "from": [
+        14.2,
+        4.2,
+        8.0
+      ],
+      "to": [
+        15.4,
+        8.6,
+        12.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            1.2,
+            4.4
+          ]
+        },
+        "south": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            1.2,
+            4.4
+          ]
+        },
+        "east": {
+          "texture": "#gauge",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            4.4,
+            4.4
+          ]
+        },
+        "up": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            1.2,
+            4.4
+          ]
+        },
+        "down": {
+          "texture": "#iron",
+          "uv": [
+            0.0,
+            0.0,
+            1.2,
+            4.4
+          ]
+        }
+      }
+    }
+  ]
+}
