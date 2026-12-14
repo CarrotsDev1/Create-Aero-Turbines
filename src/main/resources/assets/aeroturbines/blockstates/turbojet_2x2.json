@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aeroturbines:block/turbojet_2x2"
+    },
+    "facing=east": {
+      "model": "aeroturbines:block/turbojet_2x2",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "aeroturbines:block/turbojet_2x2",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "aeroturbines:block/turbojet_2x2",
+      "y": 270
+    }
+  }
+}

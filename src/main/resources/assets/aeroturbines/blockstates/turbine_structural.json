@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "aeroturbines:block/turbine_structural"
+    }
+  }
+}
