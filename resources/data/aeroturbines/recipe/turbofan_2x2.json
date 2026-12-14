@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "EAE",
+    "PPP"
+  ],
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "E": {
+      "item": "aeroturbines:turbofan_1x2"
+    },
+    "A": {
+      "item": "create:precision_mechanism"
+    },
+    "P": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "id": "aeroturbines:turbofan_2x2",
+    "count": 1
+  }
+}

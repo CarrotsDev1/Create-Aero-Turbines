@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "aeroturbines:turbofan_1x1",
+    "aeroturbines:turbofan_1x2",
+    "aeroturbines:turbofan_2x2",
+    "aeroturbines:turbojet_1x1",
+    "aeroturbines:turbojet_1x2",
+    "aeroturbines:turbojet_2x2",
+    "aeroturbines:turboprop_1x1",
+    "aeroturbines:turboprop_1x2",
+    "aeroturbines:turboprop_2x2",
+    "aeroturbines:turboshaft_1x1",
+    "aeroturbines:turboshaft_1x2",
+    "aeroturbines:turboshaft_2x2",
+    "aeroturbines:turbine_structural"
+  ]
+}
